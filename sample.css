@@ -1,0 +1,90 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body styling */
+body {
+  background: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------- HEADER ---------- */
+.header-top {
+  background: linear-gradient(135deg, #007bff, #00bcd4);
+  color: #fff;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.header-top nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-span {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.header-top ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.header-top ul li {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.header-top ul li:hover {
+  color: #ffe082;
+  transform: scale(1.05);
+}
+
+/* ---------- MAIN ---------- */
+.main-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  text-align: center;
+  padding: 2rem;
+}
+
+.main-body h1 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 1rem;
+}
+
+.main-body p {
+  font-size: 1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ---------- FOOTER ---------- */
+.footer-lower {
+  background: #222;
+  color: #ddd;
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 0.9rem;
+}
+
+.footer-lower span {
+  display: block;
+  font-weight: bold;
+  font-size: 1.2rem;
+  color: #00bcd4;
+  margin-bottom: 0.5rem;
+}
